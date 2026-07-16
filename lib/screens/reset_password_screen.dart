@@ -35,7 +35,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
     });
 
     final ApiResponse response = await ApiCaller.PostRequest(
-      url: TMUrls.recoverResetPassURL,
+      url: TMUrls.recoverResetPasswordURL,
       body: {
         "email": widget.email,
         "OTP": widget.otp,

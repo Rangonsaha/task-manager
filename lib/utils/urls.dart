@@ -10,5 +10,5 @@ class TMUrls {
   static String updateTaskStatusURL(String id,String Status) => '$baseURL/updateTaskStatus/$id/$Status';
   static String recoverVerifyEmailURL(String email) => '$baseURL/RecoverVerifyEmail/$email';
   static String recoverVerifyOtpURL(String email, String otp) => '$baseURL/RecoverVerifyOtp/$email/$otp';
-  static String recoverResetPassURL = '$baseURL/RecoverResetPass';
+  static String recoverResetPasswordURL = '$baseURL/RecoverResetPassword';
 }
